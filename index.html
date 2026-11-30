@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentação do projeto VAZEE — Sistema de Gerenciamento de Vagas de Estacionamento">
+  <title>VAZEE | Central de Documentação</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Navegação principal">
+    <a class="brand" href="#inicio" aria-label="Ir para o início">
+      <img src="projetoAPS/MVP/imagens/Logo%20Vazee.png" alt="VAZEE" width="700" height="700">
+    </a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre o projeto</a>
+      <a href="#requisitos">Requisitos</a>
+      <a href="#moscow">MoSCoW</a>
+      <a href="#mvp">MVP</a>
+      <a href="#prototipo">Protótipo Figma</a>
+      <a href="#materiais">Materiais</a>
+      <a href="#disciplina">Documentação da disciplina</a>
+    </nav>
+  </aside>
+
+  <main>
+    <header id="inicio" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Central de documentação · Engenharia de Software</p>
+        <h1>Estacione com praticidade</h1>
+        <p class="hero-text">O VAZEE é uma proposta de sistema para consultar vagas disponíveis, localizar setores e controlar a entrada e saída de veículos em estacionamentos de shopping.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#sobre">Conhecer o projeto</a>
+          <a class="button button-secondary" href="#materiais">Ver materiais</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="projetoAPS/MVP/imagens/Logo%20Vazee.png" alt="Logo oficial do VAZEE">
+      </div>
+    </header>
+
+    <section id="sobre" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">01 · Visão geral</p>
+        <h2>Sobre o projeto</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><h3>O problema</h3><p>Motoristas precisam circular manualmente pelo estacionamento sem informações prévias sobre lotação ou localização das vagas, causando perda de tempo e circulação desnecessária.</p></article>
+        <article class="card card-highlight"><h3>Objetivo</h3><p>Informar em tempo real a disponibilidade e localização de vagas, automatizar entradas e saídas e oferecer maior controle operacional aos gestores do shopping.</p></article>
+        <article class="card"><h3>Contexto</h3><p>Projeto acadêmico da disciplina de Engenharia de Software do Centro Universitário UDF, desenvolvido no 2º semestre de 2026.</p></article>
+      </div>
+      <div class="grid grid-2 content-gap">
+        <article class="card"><h3>Equipe</h3><ul class="clean-list"><li><strong>Rafael Serafim Sousa</strong> — <a href="https://github.com/rafaelserafinsousa">@rafaelserafinsousa</a></li><li><strong>Bernardo Carvalho</strong> — <a href="https://github.com/bernardo-carvalho001">@bernardo-carvalho001</a></li></ul></article>
+        <article class="card"><h3>Ferramentas e técnicas</h3><ul class="tag-list"><li>Markdown</li><li>Git e GitHub</li><li>MoSCoW</li><li>Figma</li></ul></article>
+      </div>
+    </section>
+
+    <section id="requisitos" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">02 · Levantamento</p>
+        <h2>Requisitos</h2>
+      </div>
+
+      <h3 class="subheading">Requisitos funcionais</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Requisito</th><th>Prioridade</th></tr></thead>
+          <tbody>
+            <tr><td>RF01</td><td>Identificar veículos unicamente pela placa, por leitura automática ou inserção manual.</td><td><span class="badge high">Alta</span></td></tr>
+            <tr><td>RF02</td><td>Registrar entrada e saída de veículos com data e hora vinculadas à placa.</td><td><span class="badge high">Alta</span></td></tr>
+            <tr><td>RF03</td><td>Exibir em tempo real vagas livres e a lotação do estacionamento.</td><td><span class="badge high">Alta</span></td></tr>
+            <tr><td>RF04</td><td>Identificar vagas livres e indicar setor ou andar.</td><td><span class="badge high">Alta</span></td></tr>
+            <tr><td>RF05</td><td>Calcular automaticamente o tempo de permanência.</td><td><span class="badge high">Alta</span></td></tr>
+            <tr><td>RF06</td><td>Calcular a tarifa com base no tempo estacionado.</td><td><span class="badge medium">Média</span></td></tr>
+            <tr><td>RF07</td><td>Gerenciar fidelidade por CPF, pontos e descontos.</td><td><span class="badge medium">Média</span></td></tr>
+            <tr><td>RF08</td><td>Gerar relatórios de ocupação, faturamento e movimentações.</td><td><span class="badge low">Baixa</span></td></tr>
+            <tr><td>RF09</td><td>Permitir pagamento por totem ou aplicativo e emitir comprovante.</td><td><span class="badge medium">Média</span></td></tr>
+            <tr><td>RF10</td><td>Cadastrar usuários e operadores e vincular placas aos perfis.</td><td><span class="badge high">Alta</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subheading">Requisitos de qualidade</h3>
+      <div class="grid grid-2">
+        <article class="card"><h4>RQ01 · Desempenho</h4><p>Processar entrada por leitura de placa, saída e consulta de vaga em até 3 segundos sob carga normal de até 50 requisições simultâneas.</p></article>
+        <article class="card"><h4>RQ02 · Segurança</h4><p>Armazenar senhas com hash bcrypt e registrar ações de operadores em logs auditáveis.</p></article>
+        <article class="card"><h4>RQ03 · Usabilidade</h4><p>Interface responsiva e intuitiva, com cores que indicam vagas e navegação adequada para clientes e operadores.</p></article>
+        <article class="card"><h4>RQ04 · Confiabilidade</h4><p>Disponibilidade de 99% em horário comercial, das 10h às 22h.</p></article>
+        <article class="card"><h4>RQ05 · Compatibilidade</h4><p>Funcionamento em painéis de LED físicos, desktops e tablets com design responsivo.</p></article>
+      </div>
+
+      <div class="grid grid-2 content-gap">
+        <article class="card"><h3>Regras de negócio</h3><ul class="clean-list"><li><strong>RN01:</strong> uma vaga só pode ser ocupada por um veículo por vez.</li><li><strong>RN02:</strong> pontos de fidelidade são vinculados ao CPF e não à placa.</li><li><strong>RN03:</strong> tarifa progressiva — R$ 10,00 na 1ª hora e R$ 5,00 nas demais horas.</li><li><strong>RN04:</strong> visitantes podem entrar anonimamente com base apenas na placa.</li><li><strong>RN05:</strong> apenas administradores acessam logs completos e alteram tarifas.</li><li><strong>RN06:</strong> o comprovante deve conter placa, permanência, valor e data/hora.</li></ul></article>
+        <article class="card"><h3>Critérios de aceitação</h3><ul class="clean-list"><li>A leitura ou inserção manual da placa registra entrada e data/hora.</li><li>A falha na leitura permite registro manual pelo operador.</li><li>Visitantes não cadastrados podem entrar sem coleta de modelo ou cor.</li><li>O comprovante inclui todos os dados definidos pela regra RN06.</li><li>Dados pessoais seguem a LGPD e são coletados apenas quando necessários.</li></ul></article>
+      </div>
+
+      <article class="notice"><strong>Restrições documentadas:</strong> respeito à LGPD; entrega dentro do semestre; integração com a infraestrutura já existente; orçamento limitado.</article>
+    </section>
+
+    <section id="moscow" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">03 · Escopo e prioridade</p>
+        <h2>Priorização MoSCoW</h2>
+      </div>
+      <div class="grid grid-4 moscow-grid">
+        <article class="card moscow must"><h3>Must</h3><p class="card-kicker">Essencial</p><ul><li>RF01 Identificação por placa</li><li>RF02 Entrada e saída</li><li>RF03 Vagas e lotação</li><li>RF04 Localização</li><li>RF10 Cadastro</li></ul></article>
+        <article class="card moscow should"><h3>Should</h3><p class="card-kicker">Importante</p><ul><li>RF06 Tarifa</li><li>RF07 Fidelidade</li><li>RF09 Comprovante</li><li>RQ03 Usabilidade</li><li>RQ04 Confiabilidade</li></ul></article>
+        <article class="card moscow could"><h3>Could</h3><p class="card-kicker">Desejável</p><ul><li>RF08 Relatórios avançados</li><li>RQ05 Compatibilidade ampliada</li></ul></article>
+        <article class="card moscow wont"><h3>Won't</h3><p class="card-kicker">Nesta versão</p><ul><li>Não foram definidos novos recursos fora do MVP além dos itens adiados documentados.</li></ul></article>
+      </div>
+      <p class="section-note">A prioridade foi usada para limitar o alcance da primeira versão sem impedir futuros incrementos.</p>
+    </section>
+
+    <section id="mvp" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">04 · Primeira versão</p>
+        <h2>MVP do VAZEE</h2>
+      </div>
+      <p class="lead">O MVP concentra-se em validar o controle de vagas e o fluxo básico de entrada e saída, priorizando identificação por placa, consulta em tempo real e cadastro operacional.</p>
+      <div class="grid grid-3">
+        <article class="card"><span class="number">01</span><h3>Consultar vagas</h3><p>Exibir a quantidade de vagas livres e a lotação do estacionamento.</p></article>
+        <article class="card"><span class="number">02</span><h3>Identificar pela placa</h3><p>Usar leitura automática ou inserção manual, sem exigir modelo ou cor do veículo.</p></article>
+        <article class="card"><span class="number">03</span><h3>Registrar entradas</h3><p>Vincular entrada e saída à placa e à data e hora do registro.</p></article>
+        <article class="card"><span class="number">04</span><h3>Localizar vagas</h3><p>Indicar setores ou andares que possuem vagas disponíveis.</p></article>
+        <article class="card"><span class="number">05</span><h3>Cadastrar usuários</h3><p>Criar perfis de clientes e operadores e vincular placas quando necessário.</p></article>
+        <article class="card card-highlight"><span class="number">Próximo</span><h3>Evolução</h3><p>Fidelidade, relatórios avançados, compatibilidade ampliada e melhorias na experiência.</p></article>
+      </div>
+    </section>
+
+    <section id="prototipo" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">05 · Interface conceitual</p>
+        <h2>Protótipo Figma</h2>
+      </div>
+      <div class="prototype-layout">
+        <img class="prototype-logo" src="projetoAPS/MVP/imagens/Logo%20Vazee.png" alt="Logo VAZEE usada na identidade do protótipo">
+        <article>
+          <p class="lead">O protótipo apresenta uma identidade minimalista baseada em azul-marinho, ciano e laranja.</p>
+          <ul class="clean-list"><li><strong>Aplicativo — Início:</strong> vagas disponíveis e ocupação do estacionamento.</li><li><strong>Aplicativo — Mapa de vagas:</strong> organização por andar e setor com diferenciação visual entre vagas livres e ocupadas.</li><li><strong>Painel administrativo:</strong> indicadores gerais, ocupação por andar e movimentações.</li></ul>
+          <p class="notice">Este material é conceitual. Os dados são fictícios e as telas não representam um sistema integrado a sensores, câmeras ou banco de dados.</p>
+          <a class="button button-primary" href="https://www.figma.com/proto/hMJtvAbjrjQKC7K1vItj6v/VAZEE-%E2%80%94-Aplicativo-e-Painel-Administrativo?node-id=2-2&amp;t=fd9I4hNQy3w5V32z-1">Abrir protótipo no Figma</a>
+        </article>
+      </div>
+      <div class="grid grid-3 content-gap">
+        <article class="screen-card"><div class="screen-preview"><span>Vagas disponíveis</span><strong>128</strong></div><h3>Início</h3><p>Visão geral da ocupação.</p></article>
+        <article class="screen-card"><div class="screen-preview map-preview"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div><h3>Mapa de vagas</h3><p>Localização por setor e andar.</p></article>
+        <article class="screen-card"><div class="screen-preview admin-preview"><span>Entradas 24</span><span>Saídas 19</span></div><h3>Painel administrativo</h3><p>Indicadores e movimentações.</p></article>
+      </div>
+    </section>
+
+    <section id="materiais" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">06 · Arquivos do projeto</p>
+        <h2>Materiais</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="download-card"><h3>Documento Word</h3><p>Estacionamento_Projeto_APS.docx</p><a class="button button-secondary" href="projetoAPS/Documenta%C3%A7%C3%A3o/Estacionamento_Projeto_APS.docx" download>Baixar DOCX</a></article>
+        <article class="download-card"><h3>Apresentação</h3><p>vazee-pitch.pptx</p><a class="button button-secondary" href="projetoAPS/MVP/apresente%C3%A7%C3%A3o/vazee-pitch.pptx" download>Baixar PPTX</a></article>
+      </div>
+      <article class="video-card content-gap">
+        <h3>Vídeo da apresentação do protótipo</h3>
+        <video controls preload="metadata">
+          <source src="projetoAPS/MVP/apresentecao/VAZEE_apresentacao_prototipo.mp4" type="video/mp4">
+          Seu navegador não suporta a reprodução de vídeo HTML5.
+        </video>
+      </article>
+      <div class="grid grid-2 content-gap">
+        <article class="card"><h3>Documentação original</h3><p>Os arquivos Markdown continuam acessíveis em suas pastas originais e podem ser consultados diretamente.</p><a href="projetoAPS/MoSCoW.md">Abrir MoSCoW</a><br><a href="projetoAPS/Docs/Requisitos.md">Abrir ficha de requisitos</a></article>
+        <article class="card"><h3>Imagem de identificação</h3><img class="asset-image" src="unidade%201/2d6e14d4-c7df-4bd8-8967-b31d57c5627d.jpg" alt="Imagem existente na pasta unidade 1"></article>
+      </div>
+    </section>
+
+    <section id="disciplina" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">07 · Unidade 1</p>
+        <h2>Documentação da disciplina</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="card"><h3>Atividade — Ficha de requisitos</h3><p><strong>Sistema de Estacionamento</strong></p><p>Atividade da Unidade II que transforma o levantamento em requisitos funcionais e não funcionais verificáveis.</p><h4>Exemplos documentados</h4><ul class="clean-list"><li>Cadastro e identificação de veículos.</li><li>Gerenciamento de vagas.</li><li>Entrada, saída e tempo de permanência.</li><li>Tarifa, comprovante e relatórios.</li><li>Segurança, desempenho e usabilidade.</li></ul><a class="button button-secondary" href="unidade%201/Atividade.md">Abrir atividade original</a></article>
+        <article class="card"><h3>Aula inaugural — Dinâmica do desenho</h3><p>Exercício de criação rápida de uma tela para registrar problemas da instituição.</p><p>O exemplo <strong>Facul Resolve</strong> demonstra campos de tipo de problema, local, descrição, foto e urgência.</p><a class="button button-secondary" href="unidade%201/AulaInaugural.md">Abrir dinâmica original</a></article>
+      </div>
+    </section>
+
+    <footer>
+      <div><img src="projetoAPS/MVP/imagens/Logo%20Vazee.png" alt="VAZEE"><p>Central de documentação do projeto VAZEE</p></div>
+      <p>Centro Universitário UDF · Engenharia de Software · 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
