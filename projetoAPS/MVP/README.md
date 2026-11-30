@@ -48,14 +48,6 @@ Com isso, pretende-se melhorar a experiência dos motoristas, otimizar o uso das
 
 A primeira versão do sistema prioriza as funcionalidades consideradas indispensáveis após a aplicação da técnica MoSCoW.
 
-| ID | Funcionalidade | Descrição |
-|---|---|---|
-| RF03 | Consulta de vagas disponíveis | Exibir a quantidade de vagas livres e a lotação do estacionamento. |
-| RF01 | Identificação por placa | Identificar os veículos unicamente por meio da placa, utilizando leitura automática ou inserção manual. |
-| RF02 | Registro de entrada e saída | Registrar a entrada e saída dos veículos com data e hora vinculadas à placa. |
-| RF04 | Localização de vagas | Identificar e indicar a localização das vagas livres por setor ou andar. |
-| RF10 | Cadastro de usuários | Permitir o cadastro de usuários e operadores, com possibilidade de vincular placas aos perfis. |
-
 ## Tecnologias e Recursos
 
 O documento de levantamento de requisitos prevê a integração com recursos como:
