@@ -67,6 +67,7 @@ O documento de levantamento de requisitos prevê a integração com recursos com
 - [Documentos do Projeto](../Docs/)
 - [Levantamento e Priorização de Requisitos — MoSCoW](../MoSCoW.md)
 - [README principal](../readme.md)
+- [Apresentação(Video/slides)](https://github.com/bernardo-carvalho001/Analise_e_projeto_de_Sistemas/tree/main/projetoAPS/MVP/apresente%C3%A7%C3%A3o)
 
 ## Próximas Etapas
 
