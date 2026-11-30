@@ -44,10 +44,6 @@ Desenvolver um sistema que permita consultar a disponibilidade e a localização
 
 Com isso, pretende-se melhorar a experiência dos motoristas, otimizar o uso das vagas e facilitar o gerenciamento por parte da administração do shopping.
 
-## Funcionalidades do MVP
-
-A primeira versão do sistema prioriza as funcionalidades consideradas indispensáveis após a aplicação da técnica MoSCoW.
-
 ## Tecnologias e Recursos
 
 O documento de levantamento de requisitos prevê a integração com recursos como:
