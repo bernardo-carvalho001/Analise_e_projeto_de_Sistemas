@@ -1,4 +1,14 @@
-# Vazee — Sistema de Gerenciamento de Vagas de Estacionamento
+# VAZEE — Sistema de Gerenciamento de Vagas de Estacionamento
+
+<p align="center">
+  <a href="https://bernardo-carvalho001.github.io/Analise_e_projeto_de_Sistemas/">
+    <img src="https://img.shields.io/badge/ACESSAR-SITE%20DO%20PROJETO-1597ef?style=for-the-badge&logo=github&logoColor=white" alt="Acessar documentação VAZEE">
+  </a>
+  <a href="https://github.com/bernardo-carvalho001/Analise_e_projeto_de_Sistemas/blob/main/projetoAPS/MVP/apresente%C3%A7%C3%A3o/VAZEE_apresentacao_prototipo.mp4">
+    <img src="https://img.shields.io/badge/ASSISTIR-V%C3%8DDEO%20DE%20APRESENTA%C3%87%C3%83O-22d3ee?style=for-the-badge&logo=youtube&logoColor=white" alt="Assistir apresentação do protótipo">
+  </a>
+</p>
+
 <p align="center">
   <img src="./imagens/Logo Vazee.png"
        alt="Vazee - Estacione com praticidade"
@@ -8,6 +18,8 @@
 <p align="center">
   <strong>Estacione com praticidade. Sua experiência no shopping começa aqui.</strong>
 </p>
+
+---
 
 ## Sobre o Projeto
 
@@ -20,6 +32,7 @@ A solução busca automatizar o registro de entrada e saída de veículos, monit
 Atualmente, os clientes precisam circular pelo estacionamento procurando vagas disponíveis de forma visual e manual, sem informações prévias sobre a lotação ou a localização dos espaços livres.
 
 Essa situação provoca:
+
 - Perda de tempo na procura por vagas;
 - Aumento da circulação desnecessária de veículos;
 - Dificuldade no controle da ocupação do estacionamento;
@@ -46,6 +59,7 @@ A primeira versão do sistema prioriza as funcionalidades consideradas indispens
 ## Tecnologias e Recursos
 
 O documento de levantamento de requisitos prevê a integração com recursos como:
+
 - Leitura automática de placas (LPR);
 - Câmeras e sensores;
 - Catracas e cancelas;
@@ -63,11 +77,13 @@ O documento de levantamento de requisitos prevê a integração com recursos com
 
 ## Links do Projeto
 
+- [Site oficial — Documentação VAZEE](https://bernardo-carvalho001.github.io/Analise_e_projeto_de_Sistemas/)
+- [Vídeo de apresentação do protótipo](https://github.com/bernardo-carvalho001/Analise_e_projeto_de_Sistemas/blob/main/projetoAPS/MVP/apresente%C3%A7%C3%A3o/VAZEE_apresentacao_prototipo.mp4)
 - [Documentação](../Documentação/)
 - [Documentos do Projeto](../Docs/)
 - [Levantamento e Priorização de Requisitos — MoSCoW](../MoSCoW.md)
 - [README principal](../readme.md)
-- [Apresentação(Video/slides)](https://github.com/bernardo-carvalho001/Analise_e_projeto_de_Sistemas/tree/main/projetoAPS/MVP/apresente%C3%A7%C3%A3o)
+- [Apresentação (vídeo/slides)](https://github.com/bernardo-carvalho001/Analise_e_projeto_de_Sistemas/tree/main/projetoAPS/MVP/apresente%C3%A7%C3%A3o)
 
 ## Próximas Etapas
 
@@ -83,3 +99,9 @@ Após a implementação das funcionalidades essenciais, o projeto poderá evolui
 O Vazee busca solucionar um problema recorrente nos estacionamentos de shopping centers: a dificuldade de encontrar vagas disponíveis e a falta de informações sobre a ocupação do espaço.
 
 O MVP concentra-se nas funcionalidades fundamentais para validar a proposta do sistema, priorizando a identificação dos veículos, o controle de entrada e saída e a consulta e localização de vagas disponíveis.
+
+---
+
+<p align="center">
+  <strong>VAZEE — Estacione com praticidade.</strong>
+</p>
